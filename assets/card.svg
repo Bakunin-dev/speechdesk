@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="272" viewBox="0 0 1120 272" role="img" aria-label="SpeechDesk. Расшифровка встреч на обычном ноутбуке">
+<title>SpeechDesk. Расшифровка встреч на обычном ноутбуке</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="0.28"><stop stop-color="#0b192b"/><stop offset="1" stop-color="#102d43"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#27768a" stop-opacity=".35"/><stop offset="1" stop-color="#27768a" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#38566c" stroke-width="1" opacity=".65"/></pattern>
+</defs>
+<rect width="1120" height="272" fill="url(#bg)"/>
+<rect width="1120" height="272" fill="url(#grid)"/>
+<ellipse cx="912" cy="136" rx="266" ry="227" fill="url(#glow)"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="47" y="57" font-size="22" letter-spacing="2" font-weight="700" fill="#86e6d6">05</text><path d="M97 49h44" fill="none" stroke="#49748b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="163" y="57" font-size="25" letter-spacing="0.6" font-weight="600" fill="#a2bed1">SpeechDesk</text><text x="44" y="143" font-size="50" letter-spacing="-1" font-weight="650" fill="#f3f7ff">Расшифровка встреч</text><text x="44" y="207" font-size="50" letter-spacing="-1" font-weight="650" fill="#86e6d6">на обычном ноутбуке</text><g transform="translate(910 136)"><path d="M-154 -90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 -90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M-154 90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><g stroke-linecap="round" stroke-linejoin="round">
+ <rect x="5" y="-78" width="114" height="151" rx="13" fill="#102c43" stroke="#7099ae" stroke-width="2.5"/>
+ <path d="M30 -52H69" stroke="#86e6d6" stroke-width="5"/>
+ <path d="M30 -32H95 M30 25H95 M30 43H69" stroke="#9bbacd" stroke-width="3.5"/>
+ <rect x="-125" y="-14" width="208" height="53" rx="13" fill="#091c31" stroke="#527d96" stroke-width="2.3"/>
+ <g stroke="#86e6d6" stroke-width="4.5">
+ <path d="M-110 9v6"/><path d="M-102.3 6v12"/><path d="M-94.6 1v22"/><path d="M-86.9 7v10"/><path d="M-79.2 -1v26"/><path d="M-71.5 -6v36"/><path d="M-63.8 3v18"/><path d="M-56.1 7v10"/><path d="M-48.4 9v6"/><path d="M-40.7 5v14"/><path d="M-33 -2v28"/><path d="M-25.3 4v16"/><path d="M-17.6 8v8"/><path d="M-9.9 3v18"/><path d="M-2.2 -5v34"/><path d="M5.5 1v22"/><path d="M13.2 7v10"/><path d="M20.9 9v6"/><path d="M28.6 6v12"/><path d="M36.3 2v20"/><path d="M44 7v10"/><path d="M51.7 9v6"/><path d="M59.4 5v14"/><path d="M67.1 8v8"/>
+ </g>
+ <circle cx="97" cy="54" r="33" fill="#86e6d6"/>
+ <path d="M89 40L110 54 89 68Z" fill="#0c263b" stroke="#0c263b" stroke-width="3"/>
+ <g stroke="#a6cbdc" stroke-width="3" fill="none"><rect x="-82" y="-79" width="29" height="42" rx="14.5" fill="#0e3047" stroke="#86e6d6"/>
+ <path d="M-91 -56a23.5 23.5 0 0 0 47 0M-67.5 -32.5V-20"/></g>
+</g></g></g>
+</svg>
